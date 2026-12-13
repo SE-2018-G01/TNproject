@@ -178,12 +178,12 @@ public class RingActivity extends AppCompatActivity {
         switch (ring){
             case 0:break;
             case 1:
-                mediaPlayer = MediaPlayer.create(this, R.raw.one);
+                mediaPlayer = MediaPlayer.create(this, R.raw.six);
                 mediaPlayer.setLooping(true);
                 mediaPlayer.start();
                 break;
             case 2:
-                mediaPlayer = MediaPlayer.create(this, R.raw.two);
+                mediaPlayer = MediaPlayer.create(this, R.raw.one);
                 mediaPlayer.setLooping(true);
                 mediaPlayer.start();
                 break;
@@ -203,7 +203,7 @@ public class RingActivity extends AppCompatActivity {
                 mediaPlayer.start();
                 break;
             case 6:
-                mediaPlayer = MediaPlayer.create(this, R.raw.six);
+                mediaPlayer = MediaPlayer.create(this, R.raw.two);
                 mediaPlayer.setLooping(true);
                 mediaPlayer.start();
                 break;

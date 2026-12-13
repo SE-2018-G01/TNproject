@@ -153,34 +153,34 @@ public class page1  extends Fragment implements AdapterView.OnItemClickListener,
             }
         }
         else{
-            Thread r = new Thread(new Runnable() {
-                @Override
-                public void run() {
-                    // TODO Auto-generated method stub
-                    GetHead getHead = new GetHead();
-                    try {
-                        Thread.sleep(300);
-                    } catch (InterruptedException e) {
-                        e.printStackTrace();
-                    }
-                    getHead.getRemoteInfo();
-
-                }
-            });
-            r.start();
-            try {
-                r.join(30000);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
-            if(BeanUserInformation.currentLoginUser.getIcon()!=null){
-                Bitmap bm;
-                byte[] bitmapByte = BeanUserInformation.currentLoginUser.getIcon();
-                if (bitmapByte.length != 0) {
-                    bm = BitmapFactory.decodeByteArray(bitmapByte, 0,bitmapByte.length);
-                    person.setImageBitmap(bm);
-                }
-            }
+//            Thread r = new Thread(new Runnable() {
+//                @Override
+//                public void run() {
+//                    // TODO Auto-generated method stub
+//                    GetHead getHead = new GetHead();
+//                    try {
+//                        Thread.sleep(300);
+//                    } catch (InterruptedException e) {
+//                        e.printStackTrace();
+//                    }
+//                    getHead.getRemoteInfo();
+//
+//                }
+//            });
+//            r.start();
+//            try {
+//                r.join(30000);
+//            } catch (InterruptedException e) {
+//                e.printStackTrace();
+//            }
+//            if(BeanUserInformation.currentLoginUser.getIcon()!=null){
+//                Bitmap bm;
+//                byte[] bitmapByte = BeanUserInformation.currentLoginUser.getIcon();
+//                if (bitmapByte.length != 0) {
+//                    bm = BitmapFactory.decodeByteArray(bitmapByte, 0,bitmapByte.length);
+//                    person.setImageBitmap(bm);
+//                }
+//            }
         }
         name.setText(BeanUserInformation.currentLoginUser.getUsername());
 
